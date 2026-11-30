@@ -1,1 +1,1 @@
-Start from the starting tree inside the ma project folder in a live server
+Start from the starting tree inside the ma1800 project folder in a live server
